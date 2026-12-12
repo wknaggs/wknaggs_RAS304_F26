@@ -1,7 +1,16 @@
 ---
 title: Component Selection 
 ---
+## Summary of Final Major Components
 
+| Component | Part | Qty | Function | Cost |
+| --- | --- | --- | --- | --- |
+| Microcontroller | PIC Curiosity Nano  | 1 | Generates PWM and direction signals, receives commands from the main controller, runs the windowed watchdog | In kit |
+| Motor driver | FAN8100N H-bridge | 2 | Switches motor voltage and current from the microcontroller's PWM and direction signals | $0.89/each |
+| Motor | 12V DC motor | 2 | Actuates the arm joints | $10.34/each |
+| Voltage regulator | LM7805 | 1 | Steps the supply down to 5V from 9V for the microcontroller and H-bridge logic | In kit |
+
+---
 ## Motor Power Control System
 
 1. H-Bridge PWM

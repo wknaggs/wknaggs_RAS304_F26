@@ -8,6 +8,10 @@ I used the datasheets for the parts I used as well as the standard amperage for 
 
 ![Power Budget Sheet](powerbudgetscreenshot.png){style="width:100%; max-width:700px; height:auto;"}
 
+## Power Budget Use
+
+This power budget was used to determine the necessary power supply as well as the necessary fuse amperage needed to ensure the circuit would shut off if the motors stalled, or if the cicuit shorted to allow for safe use of the board.
+
 ## Conclusions
 
 From the prepared Power Budget, I believe that the lifespan of a battery running a single motor controller and motor will be more than enough for most uses even at maximum power usage. Even though some power will be lost to heat through the H-bridge it is still efficient enough to run for several hours at maximum load.
