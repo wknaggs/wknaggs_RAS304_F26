@@ -361,6 +361,50 @@
     
     
       <li class="md-tabs__item">
+        <a href="../../07-Hardware%20V2.0/Hardware2.0/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  07 Hardware V2.0
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../08-Resources/Resources/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  08 Resources
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
         <a href="../../Appendix/" class="md-tabs__link">
           
   
@@ -752,10 +796,60 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#resouces" class="md-nav__link">
+  <a href="#pcb-design" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Resouces
+        PCB Design
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="PCB Design">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#ecad-design" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ECAD Design
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#raw-pcb" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Raw PCB
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#finished-pcb" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Finished PCB
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#resources" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Resources
       
     </span>
   </a>
@@ -898,6 +992,116 @@
     
       
         
+      
+    
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../07-Hardware%20V2.0/Hardware2.0/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    07 Hardware V2.0
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../08-Resources/Resources/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    08 Resources
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
           
         
       
@@ -989,10 +1193,60 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#resouces" class="md-nav__link">
+  <a href="#pcb-design" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Resouces
+        PCB Design
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="PCB Design">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#ecad-design" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ECAD Design
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#raw-pcb" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Raw PCB
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#finished-pcb" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Finished PCB
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#resources" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Resources
       
     </span>
   </a>
@@ -1075,13 +1329,23 @@
   <h1>Schematic and PCB</h1>
 
 <h2 id="overview">Overview</h2>
-<p>This schematic is design to support control of a motor through an H bridge being controlled by a PWM signal from a microcontroller. It uses an LC filter to minimize wear from PWM control by using an analog Voltage. </p>
+<p>This schematic is designed to support control of two DC motors through H-bridges controlled by PWM signals from a microcontroller. The board is powered through a barrel jack with a fuse, and an LM7805 regulator supplies 5V to the microcontroller and H-bridge logic. Test points and a status LED are included to help with testing and debugging.</p>
 <p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../imageschematic.png" data-desc-position="bottom"><img alt="schematic" src="../imageschematic.png"></a>
 <strong>Figure 01:</strong> Showing the subsystem schematic.</p>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../imagePCB.png" data-desc-position="bottom"><img alt="PCB" src="../imagePCB.png"></a>
-<strong>Figure 02:</strong> Showing the subsystem PCB.</p>
-<h2 id="resouces">Resouces</h2>
-<p>The schematic as a PDF download is available <a href="../Subsystem%20RAS%20304.pdf"><em>here</em></a>, and the Zip folder of the project <a href="../Subsystem%20RAS%20304.zip"><em>here</em></a>, and the PCB is available as a PDF <a href="../PCB_PDF.zip"><em>here</em></a>.</p>
+<h2 id="pcb-design">PCB Design</h2>
+<h3 id="ecad-design">ECAD Design</h3>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="ECAD-Front.png" data-desc-position="bottom"><img alt="ECAD front" src="ECAD-Front.png"></a>
+<strong>Figure 02:</strong> Showing the front of the final PCB design from ECAD.</p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="ECAD-Back.png" data-desc-position="bottom"><img alt="ECAD back" src="ECAD-Back.png"></a>
+<strong>Figure 03:</strong> Showing the back of the final PCB design from ECAD.</p>
+<h3 id="raw-pcb">Raw PCB</h3>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../PCB2.jpg" data-desc-position="bottom"><img alt="Raw PCB" src="../PCB2.jpg"></a>
+<strong>Figure 04:</strong> Showing the raw PCB before population. </p>
+<h3 id="finished-pcb">Finished PCB</h3>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../PCB1.jpg" data-desc-position="bottom"><img alt="Finished PCB" src="../PCB1.jpg"></a>
+<strong>Figure 05:</strong> Showing the finalized PCB after soldering and testing. </p>
+<h2 id="resources">Resources</h2>
+<p>The schematic as a PDF download is available <a href="../Subsystem%20RAS%20304.pdf"><em>here</em></a>, the Zip folder of the ECAD project <a href="../Subsystem%20RAS%20304.zip"><em>here</em></a>, the PCB as a PDF <a href="../PCB_PDF.zip"><em>here</em></a>, and the Gerber files submitted for this assignment <a href="../Knaggs_Walker_103.zip"><em>here</em></a>.</p>
 
 
 

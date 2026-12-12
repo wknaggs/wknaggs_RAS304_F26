@@ -29,7 +29,7 @@
 
     
       
-        <title>Individal Block Diagram - RAS 304 Data Sheet Template</title>
+        <title>Individual Block Diagram - RAS 304 Data Sheet Template</title>
       
     
     
@@ -127,7 +127,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              Individal Block Diagram
+              Individual Block Diagram
             
           </span>
         </div>
@@ -361,6 +361,50 @@
     
     
       <li class="md-tabs__item">
+        <a href="../../07-Hardware%20V2.0/Hardware2.0/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  07 Hardware V2.0
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../08-Resources/Resources/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  08 Resources
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
         <a href="../../Appendix/" class="md-tabs__link">
           
   
@@ -534,7 +578,7 @@
   <span class="md-ellipsis">
     
   
-    Individal Block Diagram
+    Individual Block Diagram
   
 
     
@@ -552,7 +596,7 @@
   <span class="md-ellipsis">
     
   
-    Individal Block Diagram
+    Individual Block Diagram
   
 
     
@@ -580,6 +624,28 @@
     <span class="md-ellipsis">
       
         Overview
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#how-each-block-meets-the-team-requirements" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        How Each Block Meets the Team Requirements
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#resources" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Resources
       
     </span>
   </a>
@@ -887,6 +953,116 @@
     
       
         
+      
+    
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../07-Hardware%20V2.0/Hardware2.0/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    07 Hardware V2.0
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../08-Resources/Resources/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    08 Resources
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
           
         
       
@@ -977,6 +1153,28 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#how-each-block-meets-the-team-requirements" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        How Each Block Meets the Team Requirements
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#resources" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Resources
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -1050,11 +1248,27 @@
   
 
 
-  <h1>Individal Block Diagram</h1>
+  <h1>Individual Block Diagram</h1>
 
 <h2 id="overview">Overview</h2>
 <p>A block diagram is an extremely helpful tool in the engineering process as it is a rough representation of the wiring and general idea of a project. It can be used to help pick components as well as build a software plan, and can be used to create prototypes and schematics. It is one of the most fundamental steps during the engineering process as the steps after it build upon it.</p>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../MotorControlBlockDiagramWalker.png" data-desc-position="bottom"><img alt="Block Diagram Motor Control" src="../MotorControlBlockDiagramWalker.png"></a></p>
+<p>This diagram has been updated for the final design. It shows the motor controller subsystem as designed and assembled for the PCB: a barrel jack power input, a fuse and LM7805 regulator, the Curiosity Nano microcontroller, and two H-bridges driving two DC motors. </p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../MotorControlBlockDiagramWalker.png" data-desc-position="bottom"><img alt="Block Diagram Motor Control" src="../MotorControlBlockDiagramWalker.png"></a>
+<strong>Figure 01:</strong> Showing the updated motor controller subsystem block diagram.</p>
+<h2 id="how-each-block-meets-the-team-requirements">How Each Block Meets the Team Requirements</h2>
+<ul>
+<li><strong>Power input (barrel jack):</strong> Provides the external supply for the subsystem so the arm can run independently of a computer. This supports the requirement that the subsystem be powered from a single external source.</li>
+<li><strong>Fuse (1.5A):</strong> Protects the board and the user if a motor stalls or a short occurs. This supports the safety requirement for the system.</li>
+<li><strong>Voltage regulator (LM7805):</strong> Steps the supply voltage down to 5V for the Curiosity Nano and the H-bridge logic, while the motor supply bypasses it. This keeps the sensitive electronics within their rated voltage range, as shown in the power budget.</li>
+<li><strong>Main controller board input:</strong> Sends the desired motion to the Curiosity Nano. This supports the requirement that the subsystems communicate so the system can account for motor angle and component temperature.</li>
+<li><strong>Curiosity Nano (microcontroller):</strong> Reads the commands from the main controller and generates the PWM signals for each motor. This supports the precise movement requirement for the 2 degree of freedom arm.</li>
+<li><strong>H-bridges (x2):</strong> Take the low power PWM and direction signals and switch the higher voltage and current the motors need. Using one per motor allows each joint to be controlled and reversed independently.</li>
+<li><strong>DC motors (x2):</strong> Actuate the two joints of the arm, meeting the movement requirement.</li>
+<li><strong>Encoder headers:</strong> Recieves and provides data to the other boards allowing for temperature readings, motor control from the central controller, and other data transmission such as emergency stops.</li>
+<li><strong>Status LED and test points:</strong> Allow quick confirmation that the board is powered and give places to probe signals during testing and debugging.</li>
+</ul>
+<h2 id="resources">Resources</h2>
+<p>The block diagram image and the source files used to create it are available as a Zip folder <a href="Block_Diagram_Source.zip"><em>here</em></a>.</p>
 
 
 

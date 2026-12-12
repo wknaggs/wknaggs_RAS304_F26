@@ -92,7 +92,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#motor-power-control-system" class="md-skip">
+        <a href="#summary-of-final-major-components" class="md-skip">
           Skip to content
         </a>
       
@@ -346,6 +346,50 @@
     
   
   06 microcontroller code
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../07-Hardware%20V2.0/Hardware2.0/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  07 Hardware V2.0
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../08-Resources/Resources/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  08 Resources
 
         </a>
       </li>
@@ -631,6 +675,17 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#summary-of-final-major-components" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Summary of Final Major Components
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#motor-power-control-system" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -909,6 +964,116 @@
     
       
         
+      
+    
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../07-Hardware%20V2.0/Hardware2.0/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    07 Hardware V2.0
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../08-Resources/Resources/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    08 Resources
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
           
         
       
@@ -987,6 +1152,17 @@
       Table of contents
     </label>
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#summary-of-final-major-components" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Summary of Final Major Components
+      
+    </span>
+  </a>
+  
+</li>
       
         <li class="md-nav__item">
   <a href="#motor-power-control-system" class="md-nav__link">
@@ -1096,6 +1272,49 @@
 
   <h1>Component Selection</h1>
 
+<h2 id="summary-of-final-major-components">Summary of Final Major Components</h2>
+<table>
+<thead>
+<tr>
+<th>Component</th>
+<th>Part</th>
+<th>Qty</th>
+<th>Function</th>
+<th>Cost</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Microcontroller</td>
+<td>PIC Curiosity Nano</td>
+<td>1</td>
+<td>Generates PWM and direction signals, receives commands from the main controller, runs the windowed watchdog</td>
+<td>In kit</td>
+</tr>
+<tr>
+<td>Motor driver</td>
+<td>FAN8100N H-bridge</td>
+<td>2</td>
+<td>Switches motor voltage and current from the microcontroller's PWM and direction signals</td>
+<td>$0.89/each</td>
+</tr>
+<tr>
+<td>Motor</td>
+<td>12V DC motor</td>
+<td>2</td>
+<td>Actuates the arm joints</td>
+<td>$10.34/each</td>
+</tr>
+<tr>
+<td>Voltage regulator</td>
+<td>LM7805</td>
+<td>1</td>
+<td>Steps the supply down to 5V from 9V for the microcontroller and H-bridge logic</td>
+<td>In kit</td>
+</tr>
+</tbody>
+</table>
+<hr>
 <h2 id="motor-power-control-system">Motor Power Control System</h2>
 <ol>
 <li>
@@ -1374,7 +1593,7 @@
       <nav class="md-footer__inner md-grid" aria-label="Footer">
         
           
-          <a href="../../01-Block-Diagram/Block-Diagram/" class="md-footer__link md-footer__link--prev" aria-label="Previous: Individal Block Diagram">
+          <a href="../../01-Block-Diagram/Block-Diagram/" class="md-footer__link md-footer__link--prev" aria-label="Previous: Individual Block Diagram">
             <div class="md-footer__button md-icon">
               
               <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"></path></svg>
@@ -1384,7 +1603,7 @@
                 Previous
               </span>
               <div class="md-ellipsis">
-                Individal Block Diagram
+                Individual Block Diagram
               </div>
             </div>
           </a>
